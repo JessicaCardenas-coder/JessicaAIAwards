@@ -1,0 +1,961 @@
+Date: Sun, 19 Apr 2026 21:22:37 +0000 (UTC)
+Message-ID: <696803923.30117.1776633757216@dodevconflprod01.dev.e2open.com>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_30116_23952989.1776633757216"
+
+------=_Part_30116_23952989.1776633757216
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>.What&#39;s New in Export Management 25.3 v25.3</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        font-size: 10pt;
+        line-height: 1.2;
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: #fff !important;
+        color: #000 !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: #000;
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        page-break-after: avoid;
+    }
+
+    pre {
+        font-family: Monaco, "Courier New", monospace;
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>.What&#39;s New in Export Management 25.3 v25.3</h1>
+    <div class=3D"Section1">
+        <div class=3D"contentLayout2">
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<p></p>
+<div data-is-conditional-content-available=3D"true" data-enabled-variants-j=
+son=3D"[{&quot;id&quot;:&quot;0A78E761017FD06CFF749F076B88381F&quot;,&quot;=
+name&quot;:&quot;HTML External&quot;,&quot;description&quot;:&quot;&quot;,&=
+quot;isPublic&quot;:false,&quot;isDefault&quot;:false,&quot;conditions&quot=
+;:[{&quot;includeUntagged&quot;:true,&quot;requiredValues&quot;:[{&quot;id&=
+quot;:&quot;0A78E761017FD099D9E95DD23235D9FB&quot;,&quot;name&quot;:&quot;e=
+xternal&quot;}]},{&quot;includeUntagged&quot;:true,&quot;requiredValues&quo=
+t;:[{&quot;id&quot;:&quot;0A78E761018023796F83BFC81744496B&quot;,&quot;name=
+&quot;:&quot;HTML&quot;}]}]},{&quot;id&quot;:&quot;0A78E7610180EA79A351CACF=
+2FAD4608&quot;,&quot;name&quot;:&quot;HTML Internal&quot;,&quot;description=
+&quot;:&quot;&quot;,&quot;isPublic&quot;:false,&quot;isDefault&quot;:false,=
+&quot;conditions&quot;:[{&quot;includeUntagged&quot;:true,&quot;requiredVal=
+ues&quot;:[{&quot;id&quot;:&quot;0A78E761017FD08750C91AF048648ECB&quot;,&qu=
+ot;name&quot;:&quot;internal&quot;}]},{&quot;includeUntagged&quot;:true,&qu=
+ot;requiredValues&quot;:[{&quot;id&quot;:&quot;0A78E7610180EA760BD0900324E5=
+E553&quot;,&quot;name&quot;:&quot;internal&quot;}]},{&quot;includeUntagged&=
+quot;:true,&quot;requiredValues&quot;:[{&quot;id&quot;:&quot;0A78E761018023=
+796F83BFC81744496B&quot;,&quot;name&quot;:&quot;HTML&quot;}]}]}]" data-curr=
+ent-variant-json=3D"{&quot;id&quot;:&quot;all&quot;,&quot;name&quot;:&quot;=
+all&quot;,&quot;description&quot;:&quot;&quot;,&quot;isPublic&quot;:false,&=
+quot;isDefault&quot;:false,&quot;conditions&quot;:[]}" data-sv-infopopup-te=
+mplate=3D"Scroll.Versions.Conditional.Templates.popupContent" class=3D"sv-i=
+nfopopup-container sv-conditional ">
+<div class=3D"confluence-information-macro has-no-icon confluence-informati=
+on-macro-note">
+<div class=3D"confluence-information-macro-body">
+<p><style type=3D"text/css">/*<![CDATA[*/
+div.rbtoc1776633757169 {padding: 0px;}
+div.rbtoc1776633757169 ul {margin-left: 0px;}
+div.rbtoc1776633757169 li {margin-left: 0px;padding-left: 0px;}
+
+/*]]>*/</style></p>
+<div class=3D"toc-macro rbtoc1776633757169">
+<ul class=3D"toc-indentation">
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-WhatisExportManage=
+ment?">What is Export Management?</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-NewFeatures">New F=
+eatures</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-Enhancements">Enha=
+ncements</a>
+<ul class=3D"toc-indentation">
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-Usabilityenhanceme=
+ntstoprovidevisibilityintoAEStransactions">Usability enhancements to provid=
+e visibility into AES transactions</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-Alertsforcustomers=
+onAESfilingresponsedelays">Alerts for customers on AES filing response dela=
+ys</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-DocumentAIuploaden=
+hancements">Document AI upload enhancements</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-RPSAuditSummaryrep=
+ortupdatedwithOrgCode">RPS Audit Summary report updated with Org Code</a></=
+li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-RegulatoryControlu=
+pdates">Regulatory Control updates</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-Partneroutboundmes=
+sagestoincludeWarningwordsforRPSscreening">Partner outbound messages to inc=
+lude Warning words for RPS screening</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-Triggertransaction=
+outboundmessagesonimportandexportupdates(INTERNAL)">Trigger transaction out=
+bound messages on import and export updates (INTERNAL)</a></li>
+</ul></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-UserInterfaceChang=
+es">User Interface Changes</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-BrowserSupport">Br=
+owser Support</a></li>
+<li><a href=3D"#id-.What'sNewinExportManagement25.3v25.3-ReleaseDetails">Re=
+lease Details</a></li>
+</ul>
+</div>
+<p></p>
+</div>
+</div>
+</div>
+<p></p>
+</div>
+</div>
+</div>
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<h1 class=3D"auto-cursor-target" id=3D"id-.What'sNewinExportManagement25.3v=
+25.3-WhatisExportManagement?"><span style=3D"color: rgb(0,0,0);">What is Ex=
+port Management?</span></h1>
+<p><span style=3D"color: rgb(0,0,0);">The Export Management application aut=
+omates export compliance, including country controls, restricted party scre=
+ening, license determination and tracking, and document generation for effi=
+cient processing.</span></p>
+<p><span style=3D"color: rgb(0,0,0);">The following are the key benefits of=
+ Export Management:</span></p>
+<ul>
+<li><span style=3D"color: rgb(0,0,0);">Guard against penalties and <span st=
+yle=3D"letter-spacing: 0.0px;">brand risks</span></span></li>
+<li><span style=3D"color: rgb(0,0,0);">Classify goods with accuracy</span><=
+/li>
+<li><span style=3D"color: rgb(0,0,0);">Accesses over 900 restricted party a=
+nd sanctions lists</span></li>
+<li><span style=3D"color: rgb(0,0,0);">Easily identify restrictions and lic=
+enses required</span></li>
+<li><span style=3D"color: rgb(0,0,0);">Establish compliance globally</span>=
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<h1 id=3D"id-.What'sNewinExportManagement25.3v25.3-NewFeatures"><span style=
+=3D"color: rgb(0,0,0);">New Features</span></h1>
+<p><span style=3D"color: rgb(0,0,0);">No new features.</span></p>
+</div>
+</div>
+</div>
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<p><br></p>
+</div>
+</div>
+</div>
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<h1 id=3D"id-.What'sNewinExportManagement25.3v25.3-Enhancements">Enhancemen=
+ts</h1>
+</div>
+</div>
+</div>
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<p><br></p>
+</div>
+</div>
+</div>
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<h2 id=3D"id-.What'sNewinExportManagement25.3v25.3-Usabilityenhancementstop=
+rovidevisibilityintoAEStransactions">Usability enhancements to provide visi=
+bility into <span style=3D"font-size: 14.0pt;letter-spacing: -0.008em;">AES=
+ transactions&nbsp;</span></h2>
+<div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><strong>Target Group: </strong>=
+End Users | e2open Internal Users (CSM/CSE/GS, Professional Services, Sales=
+, Solution Consultant)</p></td>
+</tr>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><strong>User Experience Changes=
+</strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p><strong>Current</strong></p>
+<ul>
+<li>AES filing transactions created from source transactions (Export Shipme=
+nt or Delivery) are processed in the background without providing real-time=
+ visibility to users.</li>
+<li>Tracking the status of each transaction requires multiple steps using t=
+he AES Generation Work Monitor, creating inefficiencies and increasing the =
+time to resolution.</li>
+</ul></td>
+<td class=3D"confluenceTd"><p><strong>New</strong></p><p><span>The followin=
+g enhancements are made to improve user transparency during the asynchronou=
+s creation of AES transactions:&nbsp;</span></p>
+<ul>
+<li><p><span><strong>Improved transaction visibility</strong>: Users are no=
+w automatically redirected to the AES Generation Work Monitor page immediat=
+ely after initiating AES transactions.</span></p></li>
+<li><p><span><strong>Dynamic status tracking</strong>: The system updates t=
+ransaction status in real-time, reducing the need for manual refreshes. The=
+ system continues to refresh the Work Monitor panel until the AES transacti=
+on reaches a Completed or Error status.</span></p></li>
+<li><p><strong style=3D"letter-spacing: 0.0px;">Contextual guidance</strong=
+><span style=3D"letter-spacing: 0.0px;">: The system displays actionable me=
+ssages to guide users on next steps depending on transaction status:</span>=
+</p>
+<ul>
+<li><p>Completed: =E2=80=9CClick on Source TX Id to navigate to AES.=E2=80=
+=9D</p></li>
+<li><p>Error: =E2=80=9CClick on Work ID to know about error details."</p></=
+li>
+</ul></li>
+<li><p><strong>A new screen to monitor work items</strong>: The new Create/=
+Update AES transaction work monitor, available under<span style=3D"color: r=
+gb(23,43,77);"> Export Transactions, </span>helps to track work items relat=
+ed to AES creation and updates.&nbsp;<span style=3D"letter-spacing: 0.0px;"=
+>The new Work Monitor is accessible to the following user roles:</span></p>
+<ul>
+<li><p>COMPLIANCE_MANAGER</p></li>
+<li><p>TRADE_MANAGER</p></li>
+<li><p>MPLEMENTATION_ADMINISTRATOR</p></li>
+</ul></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>&nbsp;<strong style=3D"letter-spacing: 0.0px;">How does this feature hel=
+p?</strong></p>
+<ul>
+<li><span>Improves user transparency and operational clarity during the asy=
+nchronous creation of AES transactions from source transactions</span>.&nbs=
+p;&nbsp;</li>
+<li><span>Provides real-time status visibility, guided resolution, and intu=
+itive navigation to track AES transactions.</span></li>
+</ul>
+<h2 id=3D"id-.What'sNewinExportManagement25.3v25.3-AlertsforcustomersonAESf=
+ilingresponsedelays"><span style=3D"color: rgb(23,43,77);">Alerts for custo=
+mers on <span style=3D"color: rgb(23,43,77);">AES filing response delays&nb=
+sp;</span></span></h2>
+<div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0=
+);"><strong>Target Group:&nbsp;</strong>End Users | e2open Internal Users (=
+Solution Consultant, Professional Services, CSM/CSE/GS, Sales)</span></p></=
+td>
+</tr>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><strong>User Experience Changes=
+</strong>: Export Transactions &gt; <span style=3D"color: rgb(23,43,77);"><=
+span>Transaction Search By Partner&nbsp;</span></span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Cu=
+rrent</strong></span></p><p><span style=3D"color: rgb(23,43,77);">No mechan=
+ism for customers to know if there are any delays in receiving AES filing r=
+esponses from Customs.</span></p></td>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Ne=
+w</strong></span></p>
+<ul>
+<li><span style=3D"letter-spacing: 0.0px;">A proactive email notification m=
+echanism is available to alert users when a single or batch AES transaction=
+ filing remains in the <em>Waiting for Response</em> status for the first-t=
+ime filing or an update in the following situations:</span>
+<ul>
+<li><span style=3D"letter-spacing: 0.0px;"><span style=3D"color: rgb(23,43,=
+77);">Response is not received within 30 minutes from filing.</span></span>=
+</li>
+<li><span style=3D"letter-spacing: 0.0px;"><span><span style=3D"color: rgb(=
+23,43,77);">Response is not received </span></span>due to the downtime of t=
+he Customs system, MQ server issues, or Customs Filing server issues.</span=
+></li>
+</ul></li>
+</ul>
+<ul>
+<li><p><span><strong>User subscription required</strong>: Alerts are trigge=
+red only for users who have opted in.</span></p></li>
+<li><p><span><strong>Single notification policy</strong>: Alert is sent onl=
+y once per transaction to avoid notification flooding.</span><span style=3D=
+"letter-spacing: 0.0px;">.</span><span style=3D"letter-spacing: 0.0px;">&nb=
+sp;</span></p></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class=3D"auto-cursor-target"><span style=3D"color: rgb(0,0,0);"><strong>=
+How does this feature help?</strong></span></p>
+<p><span>Provides users with timely visibility into response delays from Cu=
+stoms during AES filing, ensuring swift follow-up and minimal disruption to=
+ compliance workflows.</span></p>
+<h2 id=3D"id-.What'sNewinExportManagement25.3v25.3-DocumentAIuploadenhancem=
+ents"><span style=3D"color: rgb(23,43,77);"><span>Document AI upload enhanc=
+ements&nbsp;</span></span></h2>
+<div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0=
+);"><strong>Target Group:&nbsp;</strong>End Users | e2open Internal Users (=
+Solution Consultant, Professional Services, CSM/CSE/GS, Sales)</span></p></=
+td>
+</tr>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><strong>User Experience Changes=
+</strong>:&nbsp;</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Cu=
+rrent</strong></span></p>
+<ul>
+<li>No option to view <span>confidence levels for document uploads.</span><=
+/li>
+<li>Importing partners often receive trade documents from exporters in form=
+ats that don=E2=80=99t align with their transaction models. Manual mapping =
+is time-consuming and error prone.</li>
+</ul></td>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Ne=
+w</strong></span></p>
+<ul>
+<li><span>Users can now view confidence levels for document uploads, inspec=
+t field mappings irrespective of thresholds, and resolve errors directly th=
+rough the UI.</span>
+<ul>
+<li><p><span><strong>Confidence level display: </strong></span><span style=
+=3D"letter-spacing: 0.0px;">After upload, the UI displays field-level confi=
+dence scores such as Low, Medium, and High to help users assess the accurac=
+y of AI-generated extraction.</span></p></li>
+<li><p><span><strong>View mapping fields with High Confidence: </strong></s=
+pan><span style=3D"letter-spacing: 0.0px;">Users are now permitted to revie=
+w all document field mappings, even when confidence levels exceed the prede=
+fined threshold, ensuring full visibility and auditability.</span></p></li>
+<li><p><span><strong>Error identification for document uploads: </strong></=
+span><span style=3D"letter-spacing: 0.0px;">Should a document upload fail, =
+users are presented with&nbsp;</span>clear inline error messages<span style=
+=3D"letter-spacing: 0.0px;">, enabling quick remediation without backend in=
+volvement.</span><span style=3D"letter-spacing: 0.0px;">&nbsp;</span></p></=
+li>
+</ul></li>
+<li><p>This enhancement enables users to upload the following trade documen=
+ts in PDF format and automatically map them into structured import transact=
+ions based on the transaction type and contextual partner roles:</p>
+<ul>
+<li><p>Commercial Invoices</p></li>
+<li><p>Purchase Orders</p></li>
+<li><p>Advance Shipment Notifications (ASNs)</p></li>
+<li><p>Bill of Lading</p></li>
+</ul></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class=3D"auto-cursor-target"><span style=3D"color: rgb(0,0,0);"><strong>=
+How does this feature help?</strong></span></p>
+<ul>
+<li><p><span>Enables better user trust in Document AI extraction quality.</=
+span></p></li>
+<li><p><span>Facilitates faster troubleshooting with no reliance on support=
+ teams.</span></p></li>
+<li><p><span>Empowers users to validate and correct data confidently.</span=
+></p></li>
+<li><p>Eliminates manual re-entry of document data.</p></li>
+<li>Reduces mapping errors due to inconsistent partner role interpretations=
+.</li>
+</ul>
+<h2 id=3D"id-.What'sNewinExportManagement25.3v25.3-RPSAuditSummaryreportupd=
+atedwithOrgCode"><span style=3D"font-size: 14.0pt;letter-spacing: -0.008em;=
+">RPS Audit Summary report updated with Org Code&nbsp;</span></h2>
+<div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0=
+);"><strong>Target Group:&nbsp;</strong>End Users | e2open Internal Users (=
+Solution Consultant, Professional Services, CSM/CSE/GS, Sales)</span></p></=
+td>
+</tr>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><strong>User Experience Changes=
+</strong>: Export Transactions &gt; <span style=3D"color: rgb(23,43,77);"><=
+span>Transaction Search By Partner</span></span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Cu=
+rrent</strong></span></p><p><span style=3D"color: rgb(23,43,77);">Users can=
+not track Org level updates using the Audit Summary report. All Org level u=
+pdates are broadly captured at the Company level.</span></p></td>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Ne=
+w</strong></span></p><p>The RPS Audit Summary report is enhanced with the f=
+ollowing:</p>
+<ul>
+<li><span style=3D"color: rgb(23,43,77);"><span>The&nbsp;</span>Org Code co=
+lumn is included as part of the report to populate the organization values.=
+</span></li>
+<li><span style=3D"color: rgb(23,43,77);">The report provides Org Code as p=
+art of RPS Audit Summary report search criteria.</span></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class=3D"auto-cursor-target"><span style=3D"color: rgb(0,0,0);"><strong>=
+How does this feature help?</strong></span></p>
+<p><span style=3D"color: rgb(23,43,77);">Ability to track Org level updates=
+ using Audit Summary reports.&nbsp;</span></p>
+<h2 id=3D"id-.What'sNewinExportManagement25.3v25.3-RegulatoryControlupdates=
+"><span>Regulatory Control updates&nbsp;</span></h2>
+<div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0=
+);"><strong>Target Group:&nbsp;</strong>End Users | e2open Internal Users (=
+Solution Consultant, Professional Services, CSM/CSE/GS, Sales)</span></p></=
+td>
+</tr>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><strong>User Experience Changes=
+</strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Cu=
+rrent</strong></span></p><p><span style=3D"color: rgb(23,43,77);">NA</span>=
+</p></td>
+<td class=3D"confluenceTd">
+<div class=3D"content-wrapper">
+<p><span style=3D"color: rgb(0,0,0);"><strong>New</strong></span></p>
+<p><strong>Germany</strong></p>
+<p><span style=3D"color: rgb(23,43,77);">GL33 license determination flow is=
+ updated to adhere to the modified eligibility criteria in BAFA for the exp=
+ort and transfers of other armaments of certain Munitions list items to spe=
+cified countries. The BAFA changes are related to the&nbsp;ECCN scope and d=
+estinations.</span></p>
+<p><strong><span style=3D"color: rgb(23,43,77);">Denmark</span></strong></p=
+>
+<ul style=3D"text-align: left;margin-left: 0.0px;">
+<li>DK-GNT license management seed data is updated with a new license code,=
+&nbsp;DK-GNT1.</li>
+<li>For eligible shipment lines, LREQ decision to be determined as DK-GNT1.=
+</li>
+</ul>
+<p><strong>USA</strong></p>
+<ul>
+<li><span style=3D"color: rgb(23,43,77);">UVEU license decision is automati=
+cally determined for all destination countries except Macau and Country Gro=
+up D5 (CA14).</span></li>
+<li><span style=3D"color: rgb(23,43,77);">The following AI diffusion contro=
+ls are reverted to align with US BIS regulatory update:</span>
+<ul>
+<li>AIA, ACM, UVEU, export controls determination changes are reverted.</li=
+>
+<li>License Management seed data, AIA, ACM, UVEU, NVEU, and LPP are inactiv=
+ated.</li>
+<li>AES Qualification rule updates for UVEU and NVEU are reverted.</li>
+</ul></li>
+</ul>
+<div class=3D"confluence-information-macro confluence-information-macro-not=
+e"><span class=3D"aui-icon aui-icon-small aui-iconfont-warning confluence-i=
+nformation-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+UI changes to support AIA, ACM, and UVEU license decisions are retained for=
+ future use.
+</div>
+</div>
+</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class=3D"auto-cursor-target"><span style=3D"color: rgb(0,0,0);"><strong>=
+How does this feature help?</strong></span></p>
+<p><span style=3D"color: rgb(23,43,77);">Facilitates adherence to the lates=
+t regulatory controls for export.&nbsp;</span></p>
+<h2 id=3D"id-.What'sNewinExportManagement25.3v25.3-Partneroutboundmessagest=
+oincludeWarningwordsforRPSscreening"><span style=3D"font-size: 14.0pt;lette=
+r-spacing: -0.008em;color: rgb(51,51,51);">Partner outbound messages to inc=
+lude Warning words for RPS screening</span><span style=3D"font-size: 14.0pt=
+;letter-spacing: -0.008em;color: rgb(51,51,51);">&nbsp;</span></h2>
+<div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0=
+);"><strong>Target Group:&nbsp;</strong>End Users | e2open Internal Users (=
+Solution Consultant, Professional Services, CSM/CSE/GS, Sales)</span></p></=
+td>
+</tr>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><strong>User Experience Changes=
+</strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Cu=
+rrent</strong></span></p><p><span style=3D"color: rgb(23,43,77);">If a part=
+ner is on potential match based on Warning words, there is no provision in&=
+nbsp;partner outbound messages to understand&nbsp;which warning words trigg=
+ered a potential match.&nbsp;</span></p><p><br></p></td>
+<td class=3D"confluenceTd">
+<div class=3D"content-wrapper">
+<p><span style=3D"color: rgb(0,0,0);"><strong>New</strong></span></p>
+<p>An enhancement has been made to the Partner Outbound V2 message format t=
+o provide better visibility into RPS screening results.</p>
+<p><span>The <span style=3D"color: rgb(23,43,77);">RPL_RESULTS</span>&nbsp;=
+segment in the partner outbound message includes:</span></p>
+<ul>
+<li><span><code>&lt;WARNING_WORD&gt;:</code>&nbsp;Displays the matched warn=
+ing word.</span></li>
+<li><span><code>&lt;EXACT_MATCH&gt;:</code>&nbsp;Indicates if the match was=
+ exact (e.g., Y/N).</span></li>
+<li><span><code>&lt;MATCH_SCORE&gt;:</code>&nbsp;Shows the match score (e.g=
+., 100%).</span></li>
+</ul>
+<p><span>Example:</span></p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">&lt;RPL=
+_RESULTS&gt;
+    &lt;MATCH_WARNING_WORDS_DETAILS&gt;
+          &lt;WARNING_WORD&gt;Matched Warning Word&lt;/WARNING_WORD&gt; &nb=
+sp;=20
+          &lt;EXACT_MATCH&gt;Y&lt;/EXACT_MATCH&gt;
+          &lt;MATCH_SCORE&gt;100%&lt;/MATCH_SCORE&gt;
+     &lt;/MATCH_WARNING_WORDS_DETAILS&gt;
+&lt;/RPL_RESULTS&gt;</pre>
+</div>
+</div>
+</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class=3D"auto-cursor-target"><span style=3D"color: rgb(0,0,0);"><strong>=
+How does this feature help?</strong></span></p>
+<p>Provides visibility into the specific warning words that triggered a scr=
+eening match in outbound messages.</p>
+</div>
+</div>
+</div>
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<p></p>
+<div data-is-conditional-content-available=3D"true" data-enabled-variants-j=
+son=3D"[{&quot;id&quot;:&quot;0A78E7610180EA79A351CACF2FAD4608&quot;,&quot;=
+name&quot;:&quot;HTML Internal&quot;,&quot;description&quot;:&quot;&quot;,&=
+quot;isPublic&quot;:false,&quot;isDefault&quot;:false,&quot;conditions&quot=
+;:[{&quot;includeUntagged&quot;:true,&quot;requiredValues&quot;:[{&quot;id&=
+quot;:&quot;0A78E761017FD08750C91AF048648ECB&quot;,&quot;name&quot;:&quot;i=
+nternal&quot;}]},{&quot;includeUntagged&quot;:true,&quot;requiredValues&quo=
+t;:[{&quot;id&quot;:&quot;0A78E7610180EA760BD0900324E5E553&quot;,&quot;name=
+&quot;:&quot;internal&quot;}]},{&quot;includeUntagged&quot;:true,&quot;requ=
+iredValues&quot;:[{&quot;id&quot;:&quot;0A78E761018023796F83BFC81744496B&qu=
+ot;,&quot;name&quot;:&quot;HTML&quot;}]}]},{&quot;id&quot;:&quot;0A78E76101=
+80237BACB90D856CA6F62B&quot;,&quot;name&quot;:&quot;PDF Internal&quot;,&quo=
+t;description&quot;:&quot;&quot;,&quot;isPublic&quot;:false,&quot;isDefault=
+&quot;:false,&quot;conditions&quot;:[{&quot;includeUntagged&quot;:true,&quo=
+t;requiredValues&quot;:[{&quot;id&quot;:&quot;0A78E761017FD08750C91AF048648=
+ECB&quot;,&quot;name&quot;:&quot;internal&quot;}]},{&quot;includeUntagged&q=
+uot;:true,&quot;requiredValues&quot;:[{&quot;id&quot;:&quot;0A78E7610180EA7=
+60BD0900324E5E553&quot;,&quot;name&quot;:&quot;internal&quot;}]},{&quot;inc=
+ludeUntagged&quot;:true,&quot;requiredValues&quot;:[{&quot;id&quot;:&quot;0=
+A78E761018023796F83B35A48726227&quot;,&quot;name&quot;:&quot;PDF&quot;}]}]}=
+]" data-current-variant-json=3D"{&quot;id&quot;:&quot;all&quot;,&quot;name&=
+quot;:&quot;all&quot;,&quot;description&quot;:&quot;&quot;,&quot;isPublic&q=
+uot;:false,&quot;isDefault&quot;:false,&quot;conditions&quot;:[]}" data-sv-=
+infopopup-template=3D"Scroll.Versions.Conditional.Templates.popupContent" c=
+lass=3D"sv-infopopup-container sv-conditional ">
+<h2 id=3D"id-.What'sNewinExportManagement25.3v25.3-Triggertransactionoutbou=
+ndmessagesonimportandexportupdates(INTERNAL)"><span>Trigger transaction out=
+bound messages on import and export updates </span><span style=3D"font-size=
+: 14.0pt;letter-spacing: -0.008em;">(INTERNAL</span><span style=3D"font-siz=
+e: 14.0pt;letter-spacing: -0.008em;">)</span></h2>
+<div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0=
+);"><strong>Target Group: </strong>E2open Internal Users (Solution Consulta=
+nt, Professional Services, CSM/CSE/GS, Sales)</span></p></td>
+</tr>
+<tr>
+<td colspan=3D"2" class=3D"confluenceTd"><p><strong>User Experience Changes=
+</strong>: Export Transactions &gt; <span style=3D"color: rgb(23,43,77);"><=
+span>Transaction Search By Partner</span></span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Cu=
+rrent</strong></span></p><p>No outbound messages to notify customers about =
+export or import status updates (IM_STATUS changes).</p></td>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(0,0,0);"><strong>Ne=
+w</strong></span></p><p>A transaction outbound message is automatically gen=
+erated and transmitted for export and import status updates.</p><p>Users ca=
+n choose one of the following configurations:</p>
+<ul>
+<li>Export Status (default): Whenever an export status is updated, the syst=
+em triggers a transaction outbound message.</li>
+<li>Import Status: Whenever an import status is updated, the system trigger=
+s a transaction outbound message.&nbsp;</li>
+<li>Export and Import Status: Whenever an import or export status is update=
+d, the system triggers a transaction outbound message.&nbsp;&nbsp;</li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class=3D"auto-cursor-target"><span style=3D"color: rgb(0,0,0);"><strong>=
+How does this feature help?</strong></span></p>
+<ul>
+<li><p><span>Enhances regulatory compliance by ensuring status synchronizat=
+ion.</span></p></li>
+<li><p><span>Reduces delays in partner notifications.</span></p></li>
+</ul>
+</div>
+<p></p>
+<h1 id=3D"id-.What'sNewinExportManagement25.3v25.3-UserInterfaceChanges"><s=
+pan style=3D"color: rgb(51,51,51);">User Interface Changes</span></h1>
+<div class=3D"table-wrap">
+<table class=3D"relative-table confluenceTable" style=3D"width: 98.9577%;">
+<colgroup>
+<col style=3D"width: 28.8909%;">
+<col style=3D"width: 71.1198%;">
+</colgroup>
+<tbody>
+<tr>
+<th class=3D"confluenceTh">Screen Level Options/Changes</th>
+<th class=3D"confluenceTh">Description</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p>GMT time zone on the RPS <span style=3D"color=
+: rgb(23,43,77);">Screening Results Summary page</span></p></td>
+<td class=3D"confluenceTd">
+<div class=3D"content-wrapper">
+<p>The GMT time zone is displayed alongside the Screened Date on the RPS&nb=
+sp;<span style=3D"color: rgb(23,43,77);">Screening Results Summary page </s=
+pan>when the user's&nbsp;<span style=3D"color: rgb(23,43,77);">system time =
+zone format is other than GMT. This helps in auditing the screening results=
+.</span></p>
+</div></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p><span style=3D"color: rgb(23,43,77);">Print b=
+utton behavior with RPS screening results</span></p></td>
+<td class=3D"confluenceTd">
+<div class=3D"content-wrapper">
+<p>You can use the Print button to save the screening results in a PDF file=
+ and download it to your system.</p>
+</div></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><p>Quick Quote UI</p></td>
+<td class=3D"confluenceTd">
+<div class=3D"content-wrapper">
+<p>In the Quick Quote UI, the Country of Export (COE) field is automaticall=
+y populated with the same value as the Country of Manufacturer. Users can c=
+hange the COE, if needed.&nbsp;</p>
+</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><br></p>
+</div>
+</div>
+</div>
+<div class=3D"columnLayout single" data-layout=3D"single">
+<div class=3D"cell normal" data-type=3D"normal">
+<div class=3D"innerCell">
+<p></p>
+<div data-is-conditional-content-available=3D"true" data-enabled-variants-j=
+son=3D"[{&quot;id&quot;:&quot;0A78E7610180EA79A351CACF2FAD4608&quot;,&quot;=
+name&quot;:&quot;HTML Internal&quot;,&quot;description&quot;:&quot;&quot;,&=
+quot;isPublic&quot;:false,&quot;isDefault&quot;:false,&quot;conditions&quot=
+;:[{&quot;includeUntagged&quot;:true,&quot;requiredValues&quot;:[{&quot;id&=
+quot;:&quot;0A78E761017FD08750C91AF048648ECB&quot;,&quot;name&quot;:&quot;i=
+nternal&quot;}]},{&quot;includeUntagged&quot;:true,&quot;requiredValues&quo=
+t;:[{&quot;id&quot;:&quot;0A78E7610180EA760BD0900324E5E553&quot;,&quot;name=
+&quot;:&quot;internal&quot;}]},{&quot;includeUntagged&quot;:true,&quot;requ=
+iredValues&quot;:[{&quot;id&quot;:&quot;0A78E761018023796F83BFC81744496B&qu=
+ot;,&quot;name&quot;:&quot;HTML&quot;}]}]},{&quot;id&quot;:&quot;0A78E76101=
+80237BACB90D856CA6F62B&quot;,&quot;name&quot;:&quot;PDF Internal&quot;,&quo=
+t;description&quot;:&quot;&quot;,&quot;isPublic&quot;:false,&quot;isDefault=
+&quot;:false,&quot;conditions&quot;:[{&quot;includeUntagged&quot;:true,&quo=
+t;requiredValues&quot;:[{&quot;id&quot;:&quot;0A78E761017FD08750C91AF048648=
+ECB&quot;,&quot;name&quot;:&quot;internal&quot;}]},{&quot;includeUntagged&q=
+uot;:true,&quot;requiredValues&quot;:[{&quot;id&quot;:&quot;0A78E7610180EA7=
+60BD0900324E5E553&quot;,&quot;name&quot;:&quot;internal&quot;}]},{&quot;inc=
+ludeUntagged&quot;:true,&quot;requiredValues&quot;:[{&quot;id&quot;:&quot;0=
+A78E761018023796F83B35A48726227&quot;,&quot;name&quot;:&quot;PDF&quot;}]}]}=
+]" data-current-variant-json=3D"{&quot;id&quot;:&quot;all&quot;,&quot;name&=
+quot;:&quot;all&quot;,&quot;description&quot;:&quot;&quot;,&quot;isPublic&q=
+uot;:false,&quot;isDefault&quot;:false,&quot;conditions&quot;:[]}" data-sv-=
+infopopup-template=3D"Scroll.Versions.Conditional.Templates.popupContent" c=
+lass=3D"sv-infopopup-container sv-conditional ">
+<h1 id=3D"id-.What'sNewinExportManagement25.3v25.3-BrowserSupport"><span>Br=
+owser Support</span></h1>
+<div class=3D"content-wrapper">
+<p><a href=3D"https://confluence.dev.e2open.com/display/CI/.Browser+Support=
++for+All+Products+v25.3" rel=3D"nofollow">25.3 Browser Support</a></p>
+</div>
+<div class=3D"content-wrapper">
+<h1 id=3D"id-.What'sNewinExportManagement25.3v25.3-ReleaseDetails">Release =
+Details</h1><a href=3D"https://confluence.dev.e2open.com/display/RelMGMT/TA=
++25.3+Release+Readiness+Review" rel=3D"nofollow">TA 25.3 Release Readiness =
+Review</a>
+</div>
+</div>
+<p></p>
+</div>
+</div>
+</div>
+</div>
+<div class=3D"ms-editor-squiggler"><br>
+</div>
+    </div>
+</body>
+</html>
+------=_Part_30116_23952989.1776633757216--
